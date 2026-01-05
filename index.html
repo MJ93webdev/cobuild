@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="src/style.css">
+    <title>Vite App</title>
+  </head>
+  <body>
+    <header class=" text-white w-full fixed z-50">
+      <div class="max-w-[1152px] pt-8 pb-6 w-[85%] mx-auto flex items-center justify-between">
+        <img src="./src/assets/icons/logo-light.png" class="logo w-[122px] h-[41px]" alt="">
+        <nav class="nav--primary">
+        <ul class="flex gap-6 text-xs text-white">
+          <li><a class="hover:text-[#f5af00]" href="#">HOME</a></li>
+          <li><a class="hover:text-[#f5af00]" href="#">SERVICES</a></li>
+          <li><a class="hover:text-[#f5af00]" href="#">WORK</a></li>
+          <li><a class="hover:text-[#f5af00]" href="#">SKILLS</a></li>
+          <li><a class="hover:text-[#f5af00]" href="#">TESTIMONIALS</a></li>
+          <li><a class="hover:text-[#f5af00]" href="#">MAP</a></li>
+        </ul>
+      </nav>
+      <button class="nav-btn "><img class="w-[45px] h-[35px]" src="src/assets/icons/bars-svgrepo-com(2).svg" alt=""></button>
+    </div>
+    </header>
+
+    <main>
+      <section class="hero grid place-content-center text-white">
+        <div class="overlay bg-[rgba(51,51,51,0.47)] absolute bottom-[50vh] md:bottom-0 top-0 left-0 right-0 z-10"></div>
+        <div class="text-center z-20 mt-12 md:mt-0">
+          <h1 class="text-4xl lg:text-7xl">We’re Building Your Future</h1>
+          <p class="text-sm my-6 md:text-lg max-w-[40ch] md:max-w-full mx-auto">Take a step towards the future of construction with Cobuild</p>
+          <button class="rounded-4xl bg-[#f5af00] text-xs  p-4 px-12 hover:cursor-pointer hover:bg-neutral-700">GET A QUOTE</button>
+        </div>
+      </section>
+
+      <section class="services text-center">
+        <div class="max-w-[40ch] md:max-w-[60ch] my-18 mx-auto">
+          <h2 class="text-neutral-900 text-3xl my-6">Our Services</h2>
+          <p class="text-neutral-500 text-center">Duis sed odio sit amet nibh vulputate cursus a sit amet mauris morbi accumsan ipsum velit. Nam nec tellus a odio tincidunt auctor a ornare odio.</p>
+        </div>
+
+        <div class="my-18 grid md:grid-flow-col max-w-[1152px] mx-auto">
+
+          <div class="my-4">
+            <img class="max-w-[55px] mx-auto" src="./src/assets/icons/excavator-svgrepo-com(1).svg" alt="image of an excavator">
+            <h4 class="text-neutral-800 text-lg my-3">Fast Operations</h4>
+            <p class="text-neutral-500 max-w-[25ch] mx-auto">Cobuild impresses you with fully responsiveness and highly customization. </p>
+          </div>
+
+          <div class="my-4">
+            <img class="max-w-[55px] mx-auto" src="./src/assets/icons/crane-svgrepo-com.svg" alt="image of an excavator">
+            <h4 class="text-neutral-800 text-lg my-3">Renovation</h4>
+            <p class="text-neutral-500 max-w-[25ch] mx-auto">Cobuild impresses you with fully responsiveness and highly customization. </p>
+          </div>
+
+          <div class="my-4">
+            <img class="max-w-[55px] mx-auto" src="./src/assets/icons/interview-svgrepo-com.svg" alt="image of an excavator">
+            <h4 class="text-neutral-800 text-lg my-3">Consultation</h4>
+            <p class="text-neutral-500 max-w-[25ch] mx-auto">Cobuild impresses you with fully responsiveness and highly customization. </p>
+          </div>
+
+          <div class="my-4">
+            <img class="max-w-[55px] mx-auto" src="./src/assets/icons/building-svgrepo-com.svg" alt="image of an excavator">
+            <h4 class="text-neutral-800 text-lg my-3">Architecture</h4>
+            <p class="text-neutral-500 max-w-[25ch] mx-auto">Cobuild impresses you with fully responsiveness and highly customization. </p>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="featured relative">
+        <div class="max-w-[40ch] my-18 text-center md:max-w-[60ch] mx-auto">
+          <h2 class="text-neutral-900 text-3xl my-6">Featured Work</h2>
+          <p class="text-neutral-500">Duis sed odio sit amet nibh vulputate cursus a sit amet mauris morbi accumsan ipsum velit. Nam nec tellus a odio tincidunt auctor a ornare odio.</p>
+        </div>
+        
+        <div class="breadcrumbs text-neutral-400 mx-auto text-center">
+          <button class="btn-featured hover:text-[#f5af00] hover:cursor-pointer active">All /</button>
+          <button class="btn-featured hover:text-[#f5af00] hover:cursor-pointer">Building /</button>
+          <button class="btn-featured hover:text-[#f5af00] hover:cursor-pointer">Construction /</button>
+          <button class="btn-featured hover:text-[#f5af00] hover:cursor-pointer">Planning</button> 
+        </div>
+
+        <div class="grid md:grid-cols-3 md:grid-rows-2 mx-auto max-w-[1100px] gap-7 my-12">
+          
+          <div class="img-featured overflow-clip relative grid place-content-center cursor-pointer">
+            <!-- overlay -->
+            <div class="overlay opacity-0 inset-0 bg-[#f5b000e5] absolute z-10 grid place-content-center">
+              <img class="w-[40px] h-[40px] mx-auto" src="src/assets/icons/plus-svgrepo-com(1).svg" alt="">
+              <p class="text-white">Tower Building</p>
+            </div>
+
+            <img class="bg-image w-full" src="./src/assets/images/featured_1.jpg" alt="">
+          </div>
+          <div class="img-featured overflow-clip relative grid place-content-center cursor-pointer">
+            <!-- overlay -->
+            <div class="overlay opacity-0 inset-0 bg-[#f5b000e5] absolute z-10 grid place-content-center">
+              <img class="w-[40px] h-[40px] mx-auto" src="src/assets/icons/plus-svgrepo-com(1).svg" alt="">
+              <p class="text-white">Renovation</p>
+            </div>
+
+            <img class="bg-image w-full" src="./src/assets/images/featured_2.jpg" alt="">
+          </div>
+          <div class="img-featured overflow-clip relative grid place-content-center cursor-pointer">
+            <!-- overlay -->
+            <div class="overlay opacity-0 inset-0 bg-[#f5b000e5] absolute z-10 grid place-content-center">
+              <img class="w-[40px] h-[40px] mx-auto" src="src/assets/icons/plus-svgrepo-com(1).svg" alt="">
+              <p class="text-white">Hospital Building</p>
+            </div>
+
+            <img class="bg-image w-full" src="./src/assets/images/featured_3.jpg" alt="">
+          </div>
+          <div class="img-featured overflow-clip relative grid place-content-center cursor-pointer">
+            <!-- overlay -->
+            <div class="overlay opacity-0 inset-0 bg-[#f5b000e5] absolute z-10 grid place-content-center">
+              <img class="w-[40px] h-[40px] mx-auto" src="src/assets/icons/plus-svgrepo-com(1).svg" alt="">
+              <p class="text-white">Tower Building</p>
+            </div>
+
+            <img class="bg-image w-full" src="./src/assets/images/featured_4.jpg" alt="">
+          </div>
+          <div class="img-featured overflow-clip relative grid place-content-center cursor-pointer">
+            <!-- overlay -->
+            <div class="overlay opacity-0 inset-0 bg-[#f5b000e5] absolute z-10 grid place-content-center">
+              <img class="w-[40px] h-[40px] mx-auto" src="src/assets/icons/plus-svgrepo-com(1).svg" alt="">
+              <p class="text-white">Tower Renovation</p>
+            </div>
+
+            <img class="bg-image w-full" src="./src/assets/images/featured_5.jpg" alt="">
+          </div>
+          <div class="img-featured overflow-clip relative grid place-content-center cursor-pointer">
+            <!-- overlay -->
+            <div class="overlay opacity-0 inset-0 bg-[#f5b000e5] absolute z-10 grid place-content-center">
+              <img class="w-[40px] h-[40px] mx-auto" src="src/assets/icons/plus-svgrepo-com(1).svg" alt="">
+              <p class="text-white">Planning</p>
+            </div>
+
+            <img class="bg-image w-full" src="./src/assets/images/featured_6.jpg" alt="">
+          </div>   
+        </div>
+
+      </section>
+
+      <section>
+        <div class="mx-auto grid md:grid-cols-2 w-fit gap-8">
+
+          <div class="max-w-[40ch] md:max-w-[50ch] my-18">
+            <h2 class="text-neutral-900 text-3xl my-6">We are expert in this field since almost 20 years.</h2>
+            <p class="text-neutral-500">Proin gravida nibh vel velit auctor aliquet aenean sollicitudin, lorem quis bibendum auctor, nisi elit cuat ipsum, nec sagittis sem nibh id elit duis sed odio sit nibh vulputate cursus a sit amet mauris morbi accumsan.</p>
+          </div>
+          
+          <div class="charts mx-auto">
+            <div class="chart">
+              <img src="./src/assets/images/Capture.PNG" alt="">
+            </div>
+          </div>
+          
+        </div>
+      </section>
+
+      <section class="CTA bg-[#f5af00] my-14 grid place-content-center text-white h-[45vh] h-[45dvh] text-center">
+        <div >
+          <h3 class="my-10 text-3xl">An innovative company working with the latest technologies</h3>
+          <button class="rounded-4xl font-bold border bg-[#f5af00] text-xs p-4 px-12 hover:cursor-pointer hover:text-[#f5af00] hover:bg-white">GET A QUOTE</button>
+        </div>
+      </section>
+
+      <section class="testimonials">
+        <div class="max-w-[40ch] md:max-w-[60ch] my-14 mx-auto md:text-center">
+          <h2 class="text-neutral-900 text-3xl my-6">We are expert in this field since almost 20 years.</h2>
+          <p class="text-neutral-500">Duis aute irure dolor in reprehenderit volupte velit esse cillum fugiat pariature occaecat cupidatat proident culpa.</p>
+        </div>
+
+        <div class="grid gap-4 mx-auto my-14 w-fit md:grid-cols-2 ">
+          <div class="flex gap-4">
+            <img class=" h-[70px] w-[70px]" src="./src/assets/images/guy_1.jpg" alt="image of a happy customer">
+            <div>
+              <p class="max-w-[45ch] text-xl text-neutral-500">“It’s just brilliant. I will recommend Cobuild to everyone I know! I’m really glad to these guys got Cobuild out there.” </p>
+              <p class="mt-6 font-bold">Gene Stevens</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <img class=" h-[70px] w-[70px]" src="./src/assets/images/guy_2.jpg" alt="image of a happy customer">
+            <div>
+              <p class="max-w-[45ch] text-xl text-neutral-500">“We are so excited to launch our new company, By using Cobuild it has a great features, I think you are all about to make me happy.” </p>
+              <p class="mt-6 font-bold">Steve Genes</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact text-center grid gap-8 my-12">
+        <div class="grid place-content-center mx-auto md:grid-cols-3 md:gap-8">
+          <div class="grid place-content-center md:max-w-[25ch]">
+            <img class="max-w-[55px] mx-auto" src="./src/assets/icons/house-floor-svgrepo-com.svg" alt="">
+            <h6 class="text-neutral-900 text-lg my-2">Address</h6>
+            <p class="max-w-[30ch] text-neutral-500">220 Petersham town, Wardell
+              street, Australia PA 6550.</p>
+          </div>
+          <div class="grid place-content-center md:max-w-[25ch]">
+            <img class="max-w-[55px] mx-auto" src="./src/assets/icons/phone-svgrepo-com.svg" alt="">
+            <h6 class="text-neutral-900 text-lg my-2">Phone</h6>
+            <p class="max-w-[30ch] text-neutral-500">Phone: (04) 491 570 110
+              Fax: +04 642 021 332</p>
+          </div>
+          <div class="grid place-content-center md:max-w-[25ch]">
+            <img class="max-w-[55px] mx-auto" src="./src/assets/icons/mail-alt-3-svgrepo-com.svg" alt="">
+            <h6 class="text-neutral-900 text-lg my-2">Email</h6>
+            <p class="max-w-[30ch] text-neutral-500">support@zytheme.com
+              Twitter: @zytheme</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="grid gap-4 py-8 md:grid-flow-col border-t border-neutral-200 text-neutral-500 text-center">
+      <p>© Zytheme 2016, All Rights Reserved.</p>
+      <div class="flex gap-6 align-center justify-center">
+        <img src="./src/assets/icons/social-facebook-svgrepo-com.svg" class="max-w-[20px]" alt="icon facebook">
+        <img src="./src/assets/icons/social-linkedin-svgrepo-com.svg" class="max-w-[20px]" alt="icon facebook">
+        <img src="./src/assets/icons/social-pintarest-svgrepo-com.svg" class="max-w-[20px]" alt="icon facebook">
+      </div>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

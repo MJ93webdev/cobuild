@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import "tailwindcss";
+
+*{
+    transition: all .4s ease;
+}
+
+body{
+    font-family: "Lora", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h1,h2,h3,h4,h5,h6,a{
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.hero{
+    background-image: url("../public/1.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    height: 50vh;
+    height: 50dvh;
+    width: 100%;
+}
+
+@media(width > 768px){
+    .hero{
+        height: 100vh;
+        height: 100dvh;
+    }
+}
+
+section{
+    padding: 1rem;
+}
+
+.btn-featured.active{
+    color: #f5af00;
+}
+
+.bg-image{
+    transition: scale 500ms ease;
+}
+
+.img-featured:hover .overlay{
+    opacity: 100%;
+}
+
+.img-featured .overlay {
+    transition: opacity 500ms ease;
+}
+
+.nav-btn{
+    border: 1px solid #f5af00;
+}
+
+@media(width > 768px){
+
+    .nav-btn{
+        display: none;
+    }
+}
+
+@media(width < 768px){
+
+    .nav-btn{
+        display: block;
+    } 
+
+    .nav--primary{
+        position: absolute;
+        inset: 100% 0 0 0%;
+        overflow: hidden;
+    }
+    
+    .nav--primary[data-visible = "false"]{
+        animation: retract .4s ease forwards;
+    }
+    .nav--primary[data-visible = "true"]{
+        border-top:1px solid #333333;
+        animation: collapse .4s ease forwards;
+    }
+
+    .nav--primary ul{
+        display: flex;
+        flex-direction: column;
+        background-color: #333333;
+        height: 100%;
+        padding: .5rem;
+        border-top: 1px solid #484848;
+    }
+}
+
+@keyframes collapse {
+    0%{
+        bottom: 0;
+    }    
+    
+    100%{
+        bottom: -200%;
+    }
+}
+
+@keyframes retract {
+    0%{
+        bottom: -200%;
+    }    
+    
+    100%{
+        bottom: 0;
+    }
+}
